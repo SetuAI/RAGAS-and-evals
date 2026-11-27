@@ -1,0 +1,33 @@
+# --- secrets ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# --- generated data (rebuilt by the scripts) -------------------------------
+# (git does not allow comments at the end of a pattern line, so they go above)
+# data/chroma_db/ is rebuilt by:  python3 -m src.ingestion.ingest
+# eval/results/  is rebuilt by:   python3 -m eval.collect_answers (then F2-F4)
+data/chroma_db/
+eval/results/
+
+# --- Python ----------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- frontend --------------------------------------------------------------
+frontend/node_modules/
+frontend/dist/
+
+# --- OS / editors / local tools --------------------------------------------
+.DS_Store
+.vscode/
+.idea/
+.claude/
+*.log

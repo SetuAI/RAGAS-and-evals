@@ -1,0 +1,16 @@
+# Factsheet Fact-Checker — Session 5.2
+# Only pypdf and ragas are pinned so far. Pin the others once tested.
+
+langgraph             # The graph: nodes, edges, Send() for parallel retrieval
+langchain-core         # Document, messages, structured output
+langchain-openai        # ChatOpenAI (gpt-4o-mini) and OpenAIEmbeddings (text-embedding-3-small)
+langchain-chroma       # LangChain wrapper around Chroma
+chromadb                # The local vector database
+pypdf==6.17.0                  # Reads text out of the factsheet PDFs
+python-dotenv           # Loads OPENAI_API_KEY from the .env file
+sentence-transformers   # Runs the BAAI/bge-reranker-base cross-encoder (installs torch)
+reportlab              # Only needed to regenerate the factsheet PDFs
+fastapi                 # The web API in backend/ (tested with 0.141)
+uvicorn                 # Runs the FastAPI app: uvicorn backend.main:app
+ragas>=0.4,<0.5         # The RAGAS metrics in eval/run_ragas.py (tested with 0.4.4)
+pytest                  # Runs the checks in tests/

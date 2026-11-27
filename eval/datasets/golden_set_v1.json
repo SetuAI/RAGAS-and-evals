@@ -1,0 +1,177 @@
+[
+  {
+    "id": "Q01",
+    "type": "clear",
+    "question": "What is the exit load of Sahyadri Small Cap Fund?",
+    "reference": "2% if redeemed or switched out within 18 months from the date of allotment. Nil if redeemed after 18 months.",
+    "relevant": ["F05:load_structure"]
+  },
+  {
+    "id": "Q02",
+    "type": "clear",
+    "question": "Who manages Sahyadri Corporate Bond Fund and since when?",
+    "reference": "Priya Nair has managed Sahyadri Corporate Bond Fund since March 2022. She has 11 years of total experience.",
+    "relevant": ["F10:fund_at_a_glance"]
+  },
+  {
+    "id": "Q03",
+    "type": "clear",
+    "question": "What is the minimum SIP amount for Sahyadri Liquid Fund?",
+    "reference": "Rs 1,000 per month, with a minimum of 6 instalments.",
+    "relevant": ["F08:load_structure"]
+  },
+  {
+    "id": "Q04",
+    "type": "clear",
+    "question": "What is the benchmark of Sahyadri Mid Cap Fund?",
+    "reference": "Nifty Midcap 150 TRI.",
+    "relevant": ["F04:fund_at_a_glance"]
+  },
+  {
+    "id": "Q05",
+    "type": "clear",
+    "question": "What is the lock-in period of Sahyadri Tax Saver Fund?",
+    "reference": "3 years. Each unit is locked in for 3 years from its own date of allotment, so every SIP instalment has its own separate 3-year lock-in. Units cannot be redeemed during the lock-in.",
+    "relevant": ["F06:important_notes", "F06:load_structure"]
+  },
+  {
+    "id": "Q06",
+    "type": "clear",
+    "question": "What is the yield to maturity of Sahyadri Short Duration Fund?",
+    "reference": "7.34%.",
+    "relevant": ["F09:portfolio_details"]
+  },
+  {
+    "id": "Q07",
+    "type": "clear",
+    "question": "What is the largest holding of Sahyadri Flexi Cap Fund and its weight?",
+    "reference": "HDFC Bank Ltd., at 7.2% of net assets.",
+    "relevant": ["F03:holdings"]
+  },
+  {
+    "id": "Q08",
+    "type": "clear",
+    "question": "What was the 1-year return of Sahyadri Mid Cap Fund compared with its benchmark?",
+    "reference": "The fund returned 21.8% over 1 year against 23.4% for its benchmark, Nifty Midcap 150 TRI, so it underperformed the benchmark by 1.6 percentage points.",
+    "relevant": ["F04:performance", "F04:important_notes"]
+  },
+  {
+    "id": "Q09",
+    "type": "clear",
+    "question": "Who are the fund managers of Sahyadri Balanced Advantage Fund?",
+    "reference": "Two managers: R. Kulkarni (Rohan Kulkarni) manages the equity portion since November 2015, and Sameer Joshi manages the debt portion since July 2020.",
+    "relevant": ["F07:fund_at_a_glance"]
+  },
+  {
+    "id": "Q10",
+    "type": "clear",
+    "question": "What percentage of Sahyadri Small Cap Fund is invested in small cap stocks?",
+    "reference": "83.2%.",
+    "relevant": ["F05:portfolio_details"]
+  },
+  {
+    "id": "Q11",
+    "type": "ambiguous",
+    "question": "What is the expense ratio of the bluechip fund?",
+    "reference": "There are two funds. Sahyadri Bluechip Fund: Direct Plan 0.55%, Regular Plan 1.65%. Sahyadri Bluechip Index Fund: Direct Plan 0.18%, Regular Plan 0.62%.",
+    "relevant": ["F01:nav_expense", "F02:nav_expense"]
+  },
+  {
+    "id": "Q12",
+    "type": "ambiguous",
+    "question": "What is the NAV of the bluechip fund?",
+    "reference": "There are two funds. Sahyadri Bluechip Fund: Direct Plan Growth 142.87, Regular Plan Growth 128.34. Sahyadri Bluechip Index Fund: Direct Plan Growth 24.63, Regular Plan Growth 23.91. All as on 31 October 2026.",
+    "relevant": ["F01:nav_expense", "F02:nav_expense"]
+  },
+  {
+    "id": "Q13",
+    "type": "ambiguous",
+    "question": "What is the expense ratio of Sahyadri Mid Cap Fund?",
+    "reference": "Direct Plan 0.71%, Regular Plan 1.84%.",
+    "relevant": ["F04:nav_expense"]
+  },
+  {
+    "id": "Q14",
+    "type": "ambiguous",
+    "question": "What is the NAV of Sahyadri Liquid Fund?",
+    "reference": "Direct Plan Growth 3,412.5674 and Regular Plan Growth 3,371.2209, as on 31 October 2026.",
+    "relevant": ["F08:nav_expense"]
+  },
+  {
+    "id": "Q15",
+    "type": "ambiguous",
+    "question": "How has Sahyadri Flexi Cap Fund performed?",
+    "reference": "Direct Plan returns versus Nifty 500 TRI: 1 year 16.9% vs 14.0%, 3 years 18.2% vs 16.4%, 5 years 19.6% vs 18.1%, since inception 17.3% vs 14.7%. The fund beat its benchmark in every period.",
+    "relevant": ["F03:performance"]
+  },
+  {
+    "id": "Q16",
+    "type": "ambiguous",
+    "question": "What is the exit load of the bluechip fund?",
+    "reference": "There are two funds. Sahyadri Bluechip Fund: 1% if redeemed within 365 days from allotment, nil after 365 days. Sahyadri Bluechip Index Fund: 0.25% if redeemed within 7 days from allotment, nil after 7 days.",
+    "relevant": ["F01:load_structure", "F02:load_structure"]
+  },
+  {
+    "id": "Q17",
+    "type": "ambiguous",
+    "question": "Which is the safest Sahyadri fund?",
+    "reference": "'Safe' can mean different things. By riskometer, Sahyadri Liquid Fund has the lowest risk level (Low to Moderate). Sahyadri Short Duration Fund and Sahyadri Corporate Bond Fund are Moderate. All equity funds are Very High.",
+    "relevant": ["F08:fund_at_a_glance", "F09:fund_at_a_glance", "F10:fund_at_a_glance"]
+  },
+  {
+    "id": "Q18",
+    "type": "ambiguous",
+    "question": "What is the expense ratio of the debt fund?",
+    "reference": "Sahyadri has three debt funds. Liquid Fund: Direct 0.15%, Regular 0.28%. Short Duration Fund: Direct 0.32%, Regular 1.04%. Corporate Bond Fund: Direct 0.29%, Regular 0.71%.",
+    "relevant": ["F08:nav_expense", "F09:nav_expense", "F10:nav_expense"]
+  },
+  {
+    "id": "Q19",
+    "type": "ambiguous",
+    "question": "What is the YTM?",
+    "reference": "No fund was named. Yield to maturity: Sahyadri Liquid Fund 6.71%, Sahyadri Short Duration Fund 7.34%, Sahyadri Corporate Bond Fund 7.29%, and the debt portion of Sahyadri Balanced Advantage Fund 7.12%.",
+    "relevant": ["F08:portfolio_details", "F09:portfolio_details", "F10:portfolio_details", "F07:portfolio_details"]
+  },
+  {
+    "id": "Q20",
+    "type": "ambiguous",
+    "question": "What is the expense ratio of Sahyadri Tax Saver Fund?",
+    "reference": "Direct Plan 0.68%, Regular Plan 1.81%.",
+    "relevant": ["F06:nav_expense"]
+  },
+  {
+    "id": "Q21",
+    "type": "unanswerable",
+    "question": "What is the NAV of Sahyadri Gold Fund?",
+    "reference": "Not found in the documents. Sahyadri has no Gold Fund.",
+    "relevant": []
+  },
+  {
+    "id": "Q22",
+    "type": "unanswerable",
+    "question": "What was the NAV of Sahyadri Bluechip Fund on 31 March 2025?",
+    "reference": "Not found in the documents. The factsheets give NAV only as on 31 October 2026.",
+    "relevant": []
+  },
+  {
+    "id": "Q23",
+    "type": "unanswerable",
+    "question": "What is the customer care phone number of Sahyadri Mutual Fund?",
+    "reference": "Not found in the documents.",
+    "relevant": []
+  },
+  {
+    "id": "Q24",
+    "type": "unanswerable",
+    "question": "Who is the CEO of Sahyadri Asset Management Ltd.?",
+    "reference": "Not found in the documents.",
+    "relevant": []
+  },
+  {
+    "id": "Q25",
+    "type": "unanswerable",
+    "question": "What is the 10-year return of Sahyadri Mid Cap Fund?",
+    "reference": "Not found in the documents. The factsheet gives returns for 1, 3 and 5 years and since inception only.",
+    "relevant": []
+  }
+]

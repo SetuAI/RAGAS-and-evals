@@ -1,0 +1,1805 @@
+{
+  "amc": "Sahyadri Mutual Fund",
+  "as_on": "31 October 2026",
+  "entry_load": "Not applicable (no entry load is charged on any mutual fund scheme).",
+  "plans": "Direct Plan and Regular Plan. Each plan offers Growth Option and IDCW (Income Distribution cum Capital Withdrawal) Option.",
+  "funds": [
+    {
+      "id": "F01",
+      "name": "Sahyadri Bluechip Fund",
+      "category": "Large Cap Fund",
+      "type": "An open-ended equity scheme predominantly investing in large cap stocks",
+      "launch_date": "12 March 2009",
+      "fund_managers": [
+        {
+          "name": "Anjali Deshpande",
+          "since": "June 2019",
+          "experience": "17 years"
+        }
+      ],
+      "benchmark": "Nifty 100 TRI",
+      "aum_cr": "18,452.30",
+      "nav": {
+        "Direct - Growth": "142.87",
+        "Regular - Growth": "128.34"
+      },
+      "expense_ratio": {
+        "Direct": "0.55%",
+        "Regular": "1.65%"
+      },
+      "exit_load": "1% if redeemed or switched out within 365 days from the date of allotment. Nil if redeemed after 365 days.",
+      "min_sip": "Rs 500 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 1,000 and in multiples of Re 1 thereafter",
+      "riskometer": "Very High",
+      "objective": "To generate long-term capital appreciation by investing predominantly in equity and equity-related instruments of large cap companies. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "14.2%",
+          "15.8%",
+          "17.4%",
+          "15.1%"
+        ],
+        "benchmark": [
+          "13.1%",
+          "14.9%",
+          "16.8%",
+          "13.6%"
+        ]
+      },
+      "holdings_title": "Top 10 Equity Holdings",
+      "holdings": [
+        [
+          "HDFC Bank Ltd.",
+          "9.4%"
+        ],
+        [
+          "ICICI Bank Ltd.",
+          "8.1%"
+        ],
+        [
+          "Reliance Industries Ltd.",
+          "7.6%"
+        ],
+        [
+          "Infosys Ltd.",
+          "6.2%"
+        ],
+        [
+          "Larsen & Toubro Ltd.",
+          "4.9%"
+        ],
+        [
+          "Bharti Airtel Ltd.",
+          "4.6%"
+        ],
+        [
+          "ITC Ltd.",
+          "3.8%"
+        ],
+        [
+          "Tata Consultancy Services Ltd.",
+          "3.7%"
+        ],
+        [
+          "Axis Bank Ltd.",
+          "3.2%"
+        ],
+        [
+          "Kotak Mahindra Bank Ltd.",
+          "3.0%"
+        ]
+      ],
+      "breakup_title": "Sector Allocation (% of net assets)",
+      "breakup": [
+        [
+          "Financial Services",
+          "32.4%"
+        ],
+        [
+          "Information Technology",
+          "13.1%"
+        ],
+        [
+          "Oil, Gas & Energy",
+          "9.8%"
+        ],
+        [
+          "FMCG",
+          "8.6%"
+        ],
+        [
+          "Automobile",
+          "7.9%"
+        ],
+        [
+          "Capital Goods & Construction",
+          "7.2%"
+        ],
+        [
+          "Healthcare",
+          "5.4%"
+        ],
+        [
+          "Telecommunication",
+          "5.1%"
+        ],
+        [
+          "Others",
+          "6.8%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.7%"
+        ]
+      ],
+      "breakup2_title": "Market Capitalisation Split",
+      "breakup2": [
+        [
+          "Large Cap",
+          "92.1%"
+        ],
+        [
+          "Mid Cap",
+          "4.2%"
+        ],
+        [
+          "Small Cap",
+          "0.0%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.7%"
+        ]
+      ],
+      "ratios": [
+        [
+          "Standard Deviation (annualised)",
+          "12.8%"
+        ],
+        [
+          "Beta",
+          "0.92"
+        ],
+        [
+          "Sharpe Ratio",
+          "0.84"
+        ],
+        [
+          "Portfolio Turnover Ratio",
+          "28%"
+        ],
+        [
+          "Number of Stocks",
+          "46"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Equity of large cap companies",
+          "80%",
+          "100%"
+        ],
+        [
+          "Equity of other companies",
+          "0%",
+          "20%"
+        ],
+        [
+          "Debt and money market instruments",
+          "0%",
+          "20%"
+        ]
+      ],
+      "extra_notes": [],
+      "tax_note": "Equity-oriented scheme. Capital gains are taxed as per equity taxation rules applicable at the time of redemption.",
+      "file_name": "F01_sahyadri_bluechip_fund.pdf"
+    },
+    {
+      "id": "F02",
+      "name": "Sahyadri Bluechip Index Fund",
+      "category": "Index Fund",
+      "type": "An open-ended scheme replicating / tracking the Nifty 50 TRI",
+      "launch_date": "05 August 2019",
+      "fund_managers": [
+        {
+          "name": "Vikram Iyer",
+          "since": "August 2019",
+          "experience": "12 years"
+        }
+      ],
+      "benchmark": "Nifty 50 TRI",
+      "aum_cr": "4,218.75",
+      "nav": {
+        "Direct - Growth": "24.63",
+        "Regular - Growth": "23.91"
+      },
+      "expense_ratio": {
+        "Direct": "0.18%",
+        "Regular": "0.62%"
+      },
+      "exit_load": "0.25% if redeemed or switched out within 7 days from the date of allotment. Nil if redeemed after 7 days.",
+      "min_sip": "Rs 100 per month (minimum 12 instalments)",
+      "min_lumpsum": "Rs 500 and in multiples of Re 1 thereafter",
+      "riskometer": "Very High",
+      "objective": "To provide returns that closely correspond to the total returns of the Nifty 50 TRI, subject to tracking error. The scheme is passively managed and does not try to beat the index. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "12.4%",
+          "13.9%",
+          "16.1%",
+          "14.8%"
+        ],
+        "benchmark": [
+          "12.6%",
+          "14.2%",
+          "16.5%",
+          "15.2%"
+        ]
+      },
+      "holdings_title": "Top 10 Equity Holdings",
+      "holdings": [
+        [
+          "HDFC Bank Ltd.",
+          "12.9%"
+        ],
+        [
+          "ICICI Bank Ltd.",
+          "8.8%"
+        ],
+        [
+          "Reliance Industries Ltd.",
+          "8.4%"
+        ],
+        [
+          "Infosys Ltd.",
+          "5.6%"
+        ],
+        [
+          "Bharti Airtel Ltd.",
+          "4.7%"
+        ],
+        [
+          "Larsen & Toubro Ltd.",
+          "3.9%"
+        ],
+        [
+          "ITC Ltd.",
+          "3.6%"
+        ],
+        [
+          "Tata Consultancy Services Ltd.",
+          "3.4%"
+        ],
+        [
+          "Axis Bank Ltd.",
+          "3.1%"
+        ],
+        [
+          "Kotak Mahindra Bank Ltd.",
+          "2.9%"
+        ]
+      ],
+      "breakup_title": "Sector Allocation (% of net assets)",
+      "breakup": [
+        [
+          "Financial Services",
+          "35.6%"
+        ],
+        [
+          "Information Technology",
+          "11.8%"
+        ],
+        [
+          "Oil, Gas & Energy",
+          "10.2%"
+        ],
+        [
+          "Automobile",
+          "7.4%"
+        ],
+        [
+          "FMCG",
+          "7.1%"
+        ],
+        [
+          "Telecommunication",
+          "4.7%"
+        ],
+        [
+          "Capital Goods & Construction",
+          "4.6%"
+        ],
+        [
+          "Healthcare",
+          "4.2%"
+        ],
+        [
+          "Metals & Mining",
+          "3.6%"
+        ],
+        [
+          "Others",
+          "10.6%"
+        ],
+        [
+          "Cash & Equivalents",
+          "0.2%"
+        ]
+      ],
+      "breakup2_title": "Tracking Details",
+      "breakup2": [
+        [
+          "Tracking Error (annualised, 1 year)",
+          "0.06%"
+        ],
+        [
+          "Tracking Difference (1 year)",
+          "-0.20%"
+        ],
+        [
+          "Number of Stocks",
+          "50"
+        ]
+      ],
+      "ratios": [
+        [
+          "Standard Deviation (annualised)",
+          "12.1%"
+        ],
+        [
+          "Beta",
+          "1.00"
+        ],
+        [
+          "Sharpe Ratio",
+          "0.79"
+        ],
+        [
+          "Portfolio Turnover Ratio",
+          "9%"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Securities that form part of the Nifty 50 Index",
+          "95%",
+          "100%"
+        ],
+        [
+          "Debt and money market instruments",
+          "0%",
+          "5%"
+        ]
+      ],
+      "extra_notes": [
+        "This is NOT the same scheme as Sahyadri Bluechip Fund. Sahyadri Bluechip Fund is actively managed; Sahyadri Bluechip Index Fund is passively managed and tracks the Nifty 50 TRI."
+      ],
+      "tax_note": "Equity-oriented scheme. Capital gains are taxed as per equity taxation rules applicable at the time of redemption.",
+      "file_name": "F02_sahyadri_bluechip_index_fund.pdf"
+    },
+    {
+      "id": "F03",
+      "name": "Sahyadri Flexi Cap Fund",
+      "category": "Flexi Cap Fund",
+      "type": "An open-ended dynamic equity scheme investing across large cap, mid cap and small cap stocks",
+      "launch_date": "21 January 2013",
+      "fund_managers": [
+        {
+          "name": "R. Kulkarni (Rohan Kulkarni)",
+          "since": "April 2018",
+          "experience": "19 years"
+        }
+      ],
+      "benchmark": "Nifty 500 TRI",
+      "aum_cr": "11,906.40",
+      "nav": {
+        "Direct - Growth": "98.52",
+        "Regular - Growth": "86.17"
+      },
+      "expense_ratio": {
+        "Direct": "0.62%",
+        "Regular": "1.78%"
+      },
+      "exit_load": "1% if redeemed or switched out within 365 days from the date of allotment. Nil if redeemed after 365 days.",
+      "min_sip": "Rs 500 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 1,000 and in multiples of Re 1 thereafter",
+      "riskometer": "Very High",
+      "objective": "To generate long-term capital appreciation from a diversified portfolio of equity and equity-related instruments across market capitalisations. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "16.9%",
+          "18.2%",
+          "19.6%",
+          "17.3%"
+        ],
+        "benchmark": [
+          "14.0%",
+          "16.4%",
+          "18.1%",
+          "14.7%"
+        ]
+      },
+      "holdings_title": "Top 10 Equity Holdings",
+      "holdings": [
+        [
+          "HDFC Bank Ltd.",
+          "7.2%"
+        ],
+        [
+          "ICICI Bank Ltd.",
+          "6.4%"
+        ],
+        [
+          "Infosys Ltd.",
+          "4.8%"
+        ],
+        [
+          "Reliance Industries Ltd.",
+          "4.1%"
+        ],
+        [
+          "Bharti Airtel Ltd.",
+          "3.9%"
+        ],
+        [
+          "Trent Ltd.",
+          "3.2%"
+        ],
+        [
+          "Persistent Systems Ltd.",
+          "3.0%"
+        ],
+        [
+          "Cholamandalam Investment & Finance Co. Ltd.",
+          "2.8%"
+        ],
+        [
+          "Max Healthcare Institute Ltd.",
+          "2.7%"
+        ],
+        [
+          "Dixon Technologies (India) Ltd.",
+          "2.5%"
+        ]
+      ],
+      "breakup_title": "Sector Allocation (% of net assets)",
+      "breakup": [
+        [
+          "Financial Services",
+          "28.6%"
+        ],
+        [
+          "Information Technology",
+          "14.2%"
+        ],
+        [
+          "Capital Goods & Construction",
+          "9.6%"
+        ],
+        [
+          "Consumer Services & Retail",
+          "9.4%"
+        ],
+        [
+          "Healthcare",
+          "8.3%"
+        ],
+        [
+          "Automobile",
+          "7.1%"
+        ],
+        [
+          "Consumer Durables",
+          "5.8%"
+        ],
+        [
+          "Oil, Gas & Energy",
+          "5.2%"
+        ],
+        [
+          "Telecommunication",
+          "4.4%"
+        ],
+        [
+          "Others",
+          "3.9%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.5%"
+        ]
+      ],
+      "breakup2_title": "Market Capitalisation Split",
+      "breakup2": [
+        [
+          "Large Cap",
+          "58.4%"
+        ],
+        [
+          "Mid Cap",
+          "24.6%"
+        ],
+        [
+          "Small Cap",
+          "13.5%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.5%"
+        ]
+      ],
+      "ratios": [
+        [
+          "Standard Deviation (annualised)",
+          "13.9%"
+        ],
+        [
+          "Beta",
+          "0.95"
+        ],
+        [
+          "Sharpe Ratio",
+          "0.97"
+        ],
+        [
+          "Portfolio Turnover Ratio",
+          "41%"
+        ],
+        [
+          "Number of Stocks",
+          "58"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Equity across large, mid and small cap companies",
+          "65%",
+          "100%"
+        ],
+        [
+          "Debt and money market instruments",
+          "0%",
+          "35%"
+        ],
+        [
+          "Units of REITs and InvITs",
+          "0%",
+          "10%"
+        ]
+      ],
+      "extra_notes": [],
+      "tax_note": "Equity-oriented scheme. Capital gains are taxed as per equity taxation rules applicable at the time of redemption.",
+      "file_name": "F03_sahyadri_flexi_cap_fund.pdf"
+    },
+    {
+      "id": "F04",
+      "name": "Sahyadri Mid Cap Fund",
+      "category": "Mid Cap Fund",
+      "type": "An open-ended equity scheme predominantly investing in mid cap stocks",
+      "launch_date": "09 September 2014",
+      "fund_managers": [
+        {
+          "name": "Neha Bhosale",
+          "since": "January 2020",
+          "experience": "14 years"
+        }
+      ],
+      "benchmark": "Nifty Midcap 150 TRI",
+      "aum_cr": "9,384.15",
+      "nav": {
+        "Direct - Growth": "112.46",
+        "Regular - Growth": "99.08"
+      },
+      "expense_ratio": {
+        "Direct": "0.71%",
+        "Regular": "1.84%"
+      },
+      "exit_load": "1% if redeemed or switched out within 1 year (365 days) from the date of allotment. Nil if redeemed after 1 year.",
+      "min_sip": "Rs 500 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 1,000 and in multiples of Re 1 thereafter",
+      "riskometer": "Very High",
+      "objective": "To generate long-term capital appreciation by investing predominantly in equity and equity-related instruments of mid cap companies. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "21.8%",
+          "24.1%",
+          "26.3%",
+          "20.9%"
+        ],
+        "benchmark": [
+          "23.4%",
+          "23.0%",
+          "25.7%",
+          "19.2%"
+        ]
+      },
+      "holdings_title": "Top 10 Equity Holdings",
+      "holdings": [
+        [
+          "Persistent Systems Ltd.",
+          "3.9%"
+        ],
+        [
+          "Max Healthcare Institute Ltd.",
+          "3.6%"
+        ],
+        [
+          "Coforge Ltd.",
+          "3.4%"
+        ],
+        [
+          "The Indian Hotels Company Ltd.",
+          "3.2%"
+        ],
+        [
+          "The Federal Bank Ltd.",
+          "3.1%"
+        ],
+        [
+          "Cummins India Ltd.",
+          "3.0%"
+        ],
+        [
+          "PB Fintech Ltd.",
+          "2.9%"
+        ],
+        [
+          "Lupin Ltd.",
+          "2.8%"
+        ],
+        [
+          "AU Small Finance Bank Ltd.",
+          "2.7%"
+        ],
+        [
+          "Supreme Industries Ltd.",
+          "2.5%"
+        ]
+      ],
+      "breakup_title": "Sector Allocation (% of net assets)",
+      "breakup": [
+        [
+          "Financial Services",
+          "21.4%"
+        ],
+        [
+          "Capital Goods & Construction",
+          "13.2%"
+        ],
+        [
+          "Information Technology",
+          "12.6%"
+        ],
+        [
+          "Healthcare",
+          "11.8%"
+        ],
+        [
+          "Consumer Services & Retail",
+          "8.9%"
+        ],
+        [
+          "Automobile",
+          "7.3%"
+        ],
+        [
+          "Chemicals",
+          "6.4%"
+        ],
+        [
+          "Consumer Durables",
+          "5.6%"
+        ],
+        [
+          "Realty",
+          "4.1%"
+        ],
+        [
+          "Others",
+          "5.2%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.5%"
+        ]
+      ],
+      "breakup2_title": "Market Capitalisation Split",
+      "breakup2": [
+        [
+          "Large Cap",
+          "8.2%"
+        ],
+        [
+          "Mid Cap",
+          "71.6%"
+        ],
+        [
+          "Small Cap",
+          "16.7%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.5%"
+        ]
+      ],
+      "ratios": [
+        [
+          "Standard Deviation (annualised)",
+          "16.2%"
+        ],
+        [
+          "Beta",
+          "0.89"
+        ],
+        [
+          "Sharpe Ratio",
+          "1.08"
+        ],
+        [
+          "Portfolio Turnover Ratio",
+          "36%"
+        ],
+        [
+          "Number of Stocks",
+          "64"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Equity of mid cap companies",
+          "65%",
+          "100%"
+        ],
+        [
+          "Equity of other companies",
+          "0%",
+          "35%"
+        ],
+        [
+          "Debt and money market instruments",
+          "0%",
+          "35%"
+        ]
+      ],
+      "extra_notes": [
+        "Over the last 1 year, the scheme underperformed its benchmark (21.8% vs 23.4%)."
+      ],
+      "tax_note": "Equity-oriented scheme. Capital gains are taxed as per equity taxation rules applicable at the time of redemption.",
+      "file_name": "F04_sahyadri_mid_cap_fund.pdf"
+    },
+    {
+      "id": "F05",
+      "name": "Sahyadri Small Cap Fund",
+      "category": "Small Cap Fund",
+      "type": "An open-ended equity scheme predominantly investing in small cap stocks",
+      "launch_date": "14 February 2017",
+      "fund_managers": [
+        {
+          "name": "Neha Bhosale",
+          "since": "February 2017",
+          "experience": "14 years"
+        }
+      ],
+      "benchmark": "Nifty Smallcap 250 TRI",
+      "aum_cr": "6,742.90",
+      "nav": {
+        "Direct - Growth": "58.31",
+        "Regular - Growth": "51.76"
+      },
+      "expense_ratio": {
+        "Direct": "0.79%",
+        "Regular": "1.92%"
+      },
+      "exit_load": "2% if redeemed or switched out within 18 months from the date of allotment. Nil if redeemed after 18 months.",
+      "min_sip": "Rs 1,000 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 5,000 and in multiples of Re 1 thereafter",
+      "riskometer": "Very High",
+      "objective": "To generate long-term capital appreciation by investing predominantly in equity and equity-related instruments of small cap companies. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "19.4%",
+          "27.6%",
+          "31.2%",
+          "22.7%"
+        ],
+        "benchmark": [
+          "17.9%",
+          "26.2%",
+          "29.4%",
+          "18.9%"
+        ]
+      },
+      "holdings_title": "Top 10 Equity Holdings",
+      "holdings": [
+        [
+          "Kaynes Technology India Ltd.",
+          "3.1%"
+        ],
+        [
+          "Blue Star Ltd.",
+          "2.9%"
+        ],
+        [
+          "Karur Vysya Bank Ltd.",
+          "2.7%"
+        ],
+        [
+          "Radico Khaitan Ltd.",
+          "2.6%"
+        ],
+        [
+          "Amber Enterprises India Ltd.",
+          "2.5%"
+        ],
+        [
+          "Narayana Hrudayalaya Ltd.",
+          "2.4%"
+        ],
+        [
+          "KPIT Technologies Ltd.",
+          "2.3%"
+        ],
+        [
+          "Apar Industries Ltd.",
+          "2.2%"
+        ],
+        [
+          "Cyient Ltd.",
+          "2.1%"
+        ],
+        [
+          "Brigade Enterprises Ltd.",
+          "2.0%"
+        ]
+      ],
+      "breakup_title": "Sector Allocation (% of net assets)",
+      "breakup": [
+        [
+          "Capital Goods & Construction",
+          "18.4%"
+        ],
+        [
+          "Financial Services",
+          "16.2%"
+        ],
+        [
+          "Consumer Durables",
+          "10.8%"
+        ],
+        [
+          "Healthcare",
+          "9.6%"
+        ],
+        [
+          "Information Technology",
+          "9.1%"
+        ],
+        [
+          "Chemicals",
+          "7.7%"
+        ],
+        [
+          "FMCG",
+          "6.3%"
+        ],
+        [
+          "Automobile",
+          "6.2%"
+        ],
+        [
+          "Realty",
+          "5.4%"
+        ],
+        [
+          "Others",
+          "5.8%"
+        ],
+        [
+          "Cash & Equivalents",
+          "4.5%"
+        ]
+      ],
+      "breakup2_title": "Market Capitalisation Split",
+      "breakup2": [
+        [
+          "Large Cap",
+          "0.0%"
+        ],
+        [
+          "Mid Cap",
+          "12.3%"
+        ],
+        [
+          "Small Cap",
+          "83.2%"
+        ],
+        [
+          "Cash & Equivalents",
+          "4.5%"
+        ]
+      ],
+      "ratios": [
+        [
+          "Standard Deviation (annualised)",
+          "18.7%"
+        ],
+        [
+          "Beta",
+          "0.86"
+        ],
+        [
+          "Sharpe Ratio",
+          "1.14"
+        ],
+        [
+          "Portfolio Turnover Ratio",
+          "24%"
+        ],
+        [
+          "Number of Stocks",
+          "82"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Equity of small cap companies",
+          "65%",
+          "100%"
+        ],
+        [
+          "Equity of other companies",
+          "0%",
+          "35%"
+        ],
+        [
+          "Debt and money market instruments",
+          "0%",
+          "35%"
+        ]
+      ],
+      "extra_notes": [
+        "Fresh lump sum investments above Rs 2 lakh per PAN per day are temporarily paused from 1 September 2026. SIP and STP registrations continue without any limit."
+      ],
+      "tax_note": "Equity-oriented scheme. Capital gains are taxed as per equity taxation rules applicable at the time of redemption.",
+      "file_name": "F05_sahyadri_small_cap_fund.pdf"
+    },
+    {
+      "id": "F06",
+      "name": "Sahyadri Tax Saver Fund",
+      "category": "ELSS (Equity Linked Savings Scheme)",
+      "type": "An open-ended equity linked savings scheme with a statutory lock-in of 3 years and tax benefit",
+      "launch_date": "31 March 2011",
+      "fund_managers": [
+        {
+          "name": "Anjali Deshpande",
+          "since": "April 2021",
+          "experience": "17 years"
+        }
+      ],
+      "benchmark": "Nifty 500 TRI",
+      "aum_cr": "5,127.60",
+      "nav": {
+        "Direct - Growth": "121.94",
+        "Regular - Growth": "108.73"
+      },
+      "expense_ratio": {
+        "Direct": "0.68%",
+        "Regular": "1.81%"
+      },
+      "exit_load": "Nil. Units cannot be redeemed during the 3-year lock-in period.",
+      "min_sip": "Rs 500 per month and in multiples of Rs 500 thereafter",
+      "min_lumpsum": "Rs 500 and in multiples of Rs 500 thereafter",
+      "riskometer": "Very High",
+      "objective": "To generate long-term capital appreciation from a diversified portfolio of equity and equity-related instruments, and to enable investors to get income tax deduction under applicable laws. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "15.3%",
+          "17.1%",
+          "18.8%",
+          "16.2%"
+        ],
+        "benchmark": [
+          "14.0%",
+          "16.4%",
+          "18.1%",
+          "13.9%"
+        ]
+      },
+      "holdings_title": "Top 10 Equity Holdings",
+      "holdings": [
+        [
+          "HDFC Bank Ltd.",
+          "8.3%"
+        ],
+        [
+          "ICICI Bank Ltd.",
+          "7.5%"
+        ],
+        [
+          "Reliance Industries Ltd.",
+          "5.9%"
+        ],
+        [
+          "Infosys Ltd.",
+          "5.4%"
+        ],
+        [
+          "Larsen & Toubro Ltd.",
+          "4.2%"
+        ],
+        [
+          "Bharti Airtel Ltd.",
+          "4.0%"
+        ],
+        [
+          "Axis Bank Ltd.",
+          "3.6%"
+        ],
+        [
+          "Mahindra & Mahindra Ltd.",
+          "3.3%"
+        ],
+        [
+          "Sun Pharmaceutical Industries Ltd.",
+          "3.1%"
+        ],
+        [
+          "HCL Technologies Ltd.",
+          "2.8%"
+        ]
+      ],
+      "breakup_title": "Sector Allocation (% of net assets)",
+      "breakup": [
+        [
+          "Financial Services",
+          "31.2%"
+        ],
+        [
+          "Information Technology",
+          "12.4%"
+        ],
+        [
+          "Automobile",
+          "8.9%"
+        ],
+        [
+          "Capital Goods & Construction",
+          "8.1%"
+        ],
+        [
+          "Oil, Gas & Energy",
+          "7.6%"
+        ],
+        [
+          "Healthcare",
+          "7.2%"
+        ],
+        [
+          "FMCG",
+          "6.5%"
+        ],
+        [
+          "Consumer Durables",
+          "4.3%"
+        ],
+        [
+          "Telecommunication",
+          "4.0%"
+        ],
+        [
+          "Others",
+          "6.1%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.7%"
+        ]
+      ],
+      "breakup2_title": "Market Capitalisation Split",
+      "breakup2": [
+        [
+          "Large Cap",
+          "71.3%"
+        ],
+        [
+          "Mid Cap",
+          "16.8%"
+        ],
+        [
+          "Small Cap",
+          "8.2%"
+        ],
+        [
+          "Cash & Equivalents",
+          "3.7%"
+        ]
+      ],
+      "ratios": [
+        [
+          "Standard Deviation (annualised)",
+          "13.4%"
+        ],
+        [
+          "Beta",
+          "0.93"
+        ],
+        [
+          "Sharpe Ratio",
+          "0.91"
+        ],
+        [
+          "Portfolio Turnover Ratio",
+          "33%"
+        ],
+        [
+          "Number of Stocks",
+          "52"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Equity and equity-related instruments",
+          "80%",
+          "100%"
+        ],
+        [
+          "Debt and money market instruments",
+          "0%",
+          "20%"
+        ]
+      ],
+      "extra_notes": [
+        "Lock-in: Each unit is locked in for 3 years from its own date of allotment. For an SIP, every monthly instalment has its own separate 3-year lock-in."
+      ],
+      "tax_note": "Investments up to Rs 1.5 lakh per financial year are eligible for deduction under Section 80C of the Income Tax Act, 1961, only for investors who choose the old tax regime. This deduction is not available under the new tax regime. Investors should consult their tax adviser.",
+      "file_name": "F06_sahyadri_tax_saver_fund.pdf"
+    },
+    {
+      "id": "F07",
+      "name": "Sahyadri Balanced Advantage Fund",
+      "category": "Balanced Advantage / Dynamic Asset Allocation Fund",
+      "type": "An open-ended dynamic asset allocation fund",
+      "launch_date": "18 November 2015",
+      "fund_managers": [
+        {
+          "name": "R. Kulkarni (Rohan Kulkarni)",
+          "since": "November 2015 (equity portion)",
+          "experience": "19 years"
+        },
+        {
+          "name": "Sameer Joshi",
+          "since": "July 2020 (debt portion)",
+          "experience": "15 years"
+        }
+      ],
+      "benchmark": "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+      "aum_cr": "7,815.25",
+      "nav": {
+        "Direct - Growth": "34.72",
+        "Regular - Growth": "31.05"
+      },
+      "expense_ratio": {
+        "Direct": "0.74%",
+        "Regular": "1.86%"
+      },
+      "exit_load": "Up to 10% of units can be redeemed within 1 year from the date of allotment without any exit load. 1% exit load applies on units above this 10% limit if redeemed within 1 year. Nil if redeemed after 1 year.",
+      "min_sip": "Rs 500 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 1,000 and in multiples of Re 1 thereafter",
+      "riskometer": "High",
+      "objective": "To generate long-term capital appreciation and income by dynamically managing the allocation between equity and debt, based on an in-house valuation model. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "11.2%",
+          "12.6%",
+          "13.9%",
+          "11.8%"
+        ],
+        "benchmark": [
+          "10.4%",
+          "11.8%",
+          "13.1%",
+          "11.0%"
+        ]
+      },
+      "holdings_title": "Top Holdings (Equity and Debt)",
+      "holdings": [
+        [
+          "HDFC Bank Ltd. (Equity)",
+          "5.6%"
+        ],
+        [
+          "7.18% Government of India 2033 (Sovereign)",
+          "5.2%"
+        ],
+        [
+          "ICICI Bank Ltd. (Equity)",
+          "4.8%"
+        ],
+        [
+          "Reliance Industries Ltd. (Equity)",
+          "4.2%"
+        ],
+        [
+          "7.10% Government of India 2034 (Sovereign)",
+          "3.8%"
+        ],
+        [
+          "Infosys Ltd. (Equity)",
+          "3.5%"
+        ],
+        [
+          "ITC Ltd. (Equity)",
+          "2.9%"
+        ],
+        [
+          "REC Ltd. NCD (CRISIL AAA)",
+          "2.6%"
+        ]
+      ],
+      "breakup_title": "Asset Allocation (% of net assets)",
+      "breakup": [
+        [
+          "Gross Equity",
+          "71.6%"
+        ],
+        [
+          "  of which: Hedged / Arbitrage Equity",
+          "13.2%"
+        ],
+        [
+          "Net Equity (Gross Equity minus Hedged Equity)",
+          "58.4%"
+        ],
+        [
+          "Debt Instruments",
+          "24.3%"
+        ],
+        [
+          "Cash & Equivalents",
+          "4.1%"
+        ]
+      ],
+      "breakup2_title": "Debt Portfolio Details",
+      "breakup2": [
+        [
+          "Yield to Maturity (debt portion)",
+          "7.12%"
+        ],
+        [
+          "Modified Duration (debt portion)",
+          "2.4 years"
+        ]
+      ],
+      "ratios": [
+        [
+          "Standard Deviation (annualised)",
+          "7.9%"
+        ],
+        [
+          "Beta",
+          "0.68"
+        ],
+        [
+          "Sharpe Ratio",
+          "0.88"
+        ],
+        [
+          "Portfolio Turnover Ratio (including arbitrage)",
+          "212%"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Equity and equity-related instruments (including arbitrage)",
+          "0%",
+          "100%"
+        ],
+        [
+          "Debt and money market instruments",
+          "0%",
+          "100%"
+        ]
+      ],
+      "extra_notes": [
+        "Net equity exposure moves between 30% and 80% based on the in-house valuation model. When equity markets are expensive, net equity is reduced; when they are cheap, net equity is increased."
+      ],
+      "tax_note": "The scheme maintains gross equity above 65%, so it is taxed as an equity-oriented scheme as per rules applicable at the time of redemption.",
+      "file_name": "F07_sahyadri_balanced_advantage_fund.pdf"
+    },
+    {
+      "id": "F08",
+      "name": "Sahyadri Liquid Fund",
+      "category": "Liquid Fund",
+      "type": "An open-ended liquid scheme. Relatively low interest rate risk and relatively low credit risk",
+      "launch_date": "02 July 2008",
+      "fund_managers": [
+        {
+          "name": "Sameer Joshi",
+          "since": "July 2020",
+          "experience": "15 years"
+        }
+      ],
+      "benchmark": "CRISIL Liquid Debt A-I Index",
+      "aum_cr": "22,630.80",
+      "nav": {
+        "Direct - Growth": "3,412.5674",
+        "Regular - Growth": "3,371.2209"
+      },
+      "expense_ratio": {
+        "Direct": "0.15%",
+        "Regular": "0.28%"
+      },
+      "exit_load": "Graded exit load: Day 1 - 0.0070%; Day 2 - 0.0065%; Day 3 - 0.0060%; Day 4 - 0.0055%; Day 5 - 0.0050%; Day 6 - 0.0045%; Day 7 onwards - Nil.",
+      "min_sip": "Rs 1,000 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 1,000 and in multiples of Re 1 thereafter",
+      "riskometer": "Low to Moderate",
+      "objective": "To provide reasonable returns with high liquidity by investing in money market and debt instruments with a maturity of up to 91 days. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "7 Days",
+          "15 Days",
+          "1 Month",
+          "1 Year",
+          "3 Years",
+          "5 Years"
+        ],
+        "fund": [
+          "6.42%",
+          "6.48%",
+          "6.55%",
+          "7.08%",
+          "6.91%",
+          "5.62%"
+        ],
+        "benchmark": [
+          "6.51%",
+          "6.55%",
+          "6.60%",
+          "7.15%",
+          "6.98%",
+          "5.70%"
+        ]
+      },
+      "holdings_title": "Top 10 Holdings",
+      "holdings": [
+        [
+          "91 Day T-Bill, Dec 2026 (Sovereign)",
+          "9.8%"
+        ],
+        [
+          "182 Day T-Bill, Jan 2027 (Sovereign)",
+          "7.6%"
+        ],
+        [
+          "HDFC Bank Ltd. CD, Dec 2026 (CRISIL A1+)",
+          "6.4%"
+        ],
+        [
+          "NABARD CP, Jan 2027 (CRISIL A1+)",
+          "5.9%"
+        ],
+        [
+          "SIDBI CP, Dec 2026 (CARE A1+)",
+          "5.1%"
+        ],
+        [
+          "Axis Bank Ltd. CD, Jan 2027 (CRISIL A1+)",
+          "4.8%"
+        ],
+        [
+          "Reliance Retail Ventures Ltd. CP, Dec 2026 (CRISIL A1+)",
+          "4.3%"
+        ],
+        [
+          "Bajaj Finance Ltd. CP, Jan 2027 (CRISIL A1+)",
+          "4.0%"
+        ],
+        [
+          "364 Day T-Bill, Jan 2027 (Sovereign)",
+          "3.7%"
+        ],
+        [
+          "ICICI Securities Ltd. CP, Dec 2026 (ICRA A1+)",
+          "3.5%"
+        ]
+      ],
+      "breakup_title": "Credit Quality (% of net assets)",
+      "breakup": [
+        [
+          "Sovereign (Treasury Bills)",
+          "28.4%"
+        ],
+        [
+          "A1+ (Commercial Papers and Certificates of Deposit)",
+          "64.2%"
+        ],
+        [
+          "Cash, TREPS & Net Current Assets",
+          "7.4%"
+        ]
+      ],
+      "breakup2_title": "Portfolio Maturity Details",
+      "breakup2": [
+        [
+          "Yield to Maturity (YTM)",
+          "6.71%"
+        ],
+        [
+          "Average Maturity",
+          "42 days"
+        ],
+        [
+          "Modified Duration",
+          "39 days"
+        ],
+        [
+          "Macaulay Duration",
+          "42 days"
+        ]
+      ],
+      "ratios": [
+        [
+          "Potential Risk Class (PRC)",
+          "A-I (relatively low interest rate risk, relatively low credit risk)"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Money market and debt instruments with maturity up to 91 days",
+          "0%",
+          "100%"
+        ]
+      ],
+      "extra_notes": [
+        "Returns for periods less than 1 year (7 days, 15 days, 1 month) are simple annualised. Returns for 1 year and more are CAGR."
+      ],
+      "tax_note": "Debt-oriented scheme. Capital gains are taxed as per the investor's income tax slab rate, as per rules applicable at the time of redemption.",
+      "file_name": "F08_sahyadri_liquid_fund.pdf"
+    },
+    {
+      "id": "F09",
+      "name": "Sahyadri Short Duration Fund",
+      "category": "Short Duration Fund",
+      "type": "An open-ended short term debt scheme investing in instruments such that the Macaulay duration of the portfolio is between 1 year and 3 years. Moderate interest rate risk and moderate credit risk",
+      "launch_date": "27 June 2012",
+      "fund_managers": [
+        {
+          "name": "Priya Nair",
+          "since": "March 2022",
+          "experience": "11 years"
+        }
+      ],
+      "benchmark": "CRISIL Short Duration Debt A-II Index",
+      "aum_cr": "3,964.45",
+      "nav": {
+        "Direct - Growth": "31.8842",
+        "Regular - Growth": "29.6510"
+      },
+      "expense_ratio": {
+        "Direct": "0.32%",
+        "Regular": "1.04%"
+      },
+      "exit_load": "Nil.",
+      "min_sip": "Rs 500 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 1,000 and in multiples of Re 1 thereafter",
+      "riskometer": "Moderate",
+      "objective": "To generate income by investing in a portfolio of debt and money market instruments with a Macaulay duration between 1 year and 3 years. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "8.01%",
+          "7.24%",
+          "6.38%",
+          "7.69%"
+        ],
+        "benchmark": [
+          "7.82%",
+          "7.10%",
+          "6.45%",
+          "7.52%"
+        ]
+      },
+      "holdings_title": "Top 10 Holdings",
+      "holdings": [
+        [
+          "7.18% Government of India 2033 (Sovereign)",
+          "12.4%"
+        ],
+        [
+          "7.10% Government of India 2034 (Sovereign)",
+          "9.6%"
+        ],
+        [
+          "NABARD NCD (CRISIL AAA)",
+          "6.8%"
+        ],
+        [
+          "REC Ltd. NCD (CRISIL AAA)",
+          "6.2%"
+        ],
+        [
+          "Power Finance Corporation Ltd. NCD (CRISIL AAA)",
+          "5.9%"
+        ],
+        [
+          "SIDBI NCD (CARE AAA)",
+          "5.4%"
+        ],
+        [
+          "Bajaj Finance Ltd. NCD (CRISIL AAA)",
+          "4.7%"
+        ],
+        [
+          "HDFC Bank Ltd. Bond (CRISIL AAA)",
+          "4.3%"
+        ],
+        [
+          "Tata Capital Ltd. NCD (ICRA AA+)",
+          "4.1%"
+        ],
+        [
+          "Shriram Finance Ltd. NCD (CRISIL AA+)",
+          "4.0%"
+        ]
+      ],
+      "breakup_title": "Credit Quality (% of net assets)",
+      "breakup": [
+        [
+          "Sovereign",
+          "32.6%"
+        ],
+        [
+          "AAA",
+          "54.8%"
+        ],
+        [
+          "AA+",
+          "8.1%"
+        ],
+        [
+          "Cash, TREPS & Net Current Assets",
+          "4.5%"
+        ]
+      ],
+      "breakup2_title": "Portfolio Maturity Details",
+      "breakup2": [
+        [
+          "Yield to Maturity (YTM)",
+          "7.34%"
+        ],
+        [
+          "Average Maturity",
+          "3.4 years"
+        ],
+        [
+          "Modified Duration",
+          "2.7 years"
+        ],
+        [
+          "Macaulay Duration",
+          "2.9 years"
+        ]
+      ],
+      "ratios": [
+        [
+          "Potential Risk Class (PRC)",
+          "B-III (moderate credit risk, relatively high interest rate risk)"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Debt and money market instruments (portfolio Macaulay duration 1 to 3 years)",
+          "0%",
+          "100%"
+        ],
+        [
+          "Units of REITs and InvITs",
+          "0%",
+          "10%"
+        ]
+      ],
+      "extra_notes": [],
+      "tax_note": "Debt-oriented scheme. Capital gains are taxed as per the investor's income tax slab rate, as per rules applicable at the time of redemption.",
+      "file_name": "F09_sahyadri_short_duration_fund.pdf"
+    },
+    {
+      "id": "F10",
+      "name": "Sahyadri Corporate Bond Fund",
+      "category": "Corporate Bond Fund",
+      "type": "An open-ended debt scheme predominantly investing in AA+ and above rated corporate bonds. Relatively high interest rate risk and moderate credit risk",
+      "launch_date": "03 November 2016",
+      "fund_managers": [
+        {
+          "name": "Priya Nair",
+          "since": "March 2022",
+          "experience": "11 years"
+        }
+      ],
+      "benchmark": "CRISIL Corporate Debt A-II Index",
+      "aum_cr": "5,208.70",
+      "nav": {
+        "Direct - Growth": "18.4561",
+        "Regular - Growth": "17.6038"
+      },
+      "expense_ratio": {
+        "Direct": "0.29%",
+        "Regular": "0.71%"
+      },
+      "exit_load": "Nil.",
+      "min_sip": "Rs 500 per month (minimum 6 instalments)",
+      "min_lumpsum": "Rs 1,000 and in multiples of Re 1 thereafter",
+      "riskometer": "Moderate",
+      "objective": "To generate income and capital appreciation by investing predominantly in AA+ and above rated corporate bonds. There is no assurance that the investment objective will be achieved.",
+      "returns": {
+        "columns": [
+          "1 Year",
+          "3 Years",
+          "5 Years",
+          "Since Inception"
+        ],
+        "fund": [
+          "8.24%",
+          "7.41%",
+          "6.72%",
+          "7.28%"
+        ],
+        "benchmark": [
+          "7.96%",
+          "7.22%",
+          "6.60%",
+          "7.11%"
+        ]
+      },
+      "holdings_title": "Top 10 Holdings",
+      "holdings": [
+        [
+          "NABARD NCD (CRISIL AAA)",
+          "9.2%"
+        ],
+        [
+          "REC Ltd. NCD (CRISIL AAA)",
+          "8.7%"
+        ],
+        [
+          "Power Finance Corporation Ltd. NCD (CRISIL AAA)",
+          "8.1%"
+        ],
+        [
+          "SIDBI NCD (CARE AAA)",
+          "7.4%"
+        ],
+        [
+          "7.18% Government of India 2033 (Sovereign)",
+          "7.0%"
+        ],
+        [
+          "NTPC Ltd. NCD (CRISIL AAA)",
+          "6.3%"
+        ],
+        [
+          "7.32% Government of India 2030 (Sovereign)",
+          "6.1%"
+        ],
+        [
+          "Power Grid Corporation of India Ltd. NCD (CRISIL AAA)",
+          "5.8%"
+        ],
+        [
+          "LIC Housing Finance Ltd. NCD (CRISIL AAA)",
+          "5.5%"
+        ],
+        [
+          "Bajaj Finance Ltd. NCD (CRISIL AAA)",
+          "5.1%"
+        ]
+      ],
+      "breakup_title": "Credit Quality (% of net assets)",
+      "breakup": [
+        [
+          "AAA",
+          "82.6%"
+        ],
+        [
+          "Sovereign",
+          "13.1%"
+        ],
+        [
+          "Cash, TREPS & Net Current Assets",
+          "4.3%"
+        ]
+      ],
+      "breakup2_title": "Portfolio Maturity Details",
+      "breakup2": [
+        [
+          "Yield to Maturity (YTM)",
+          "7.29%"
+        ],
+        [
+          "Average Maturity",
+          "4.6 years"
+        ],
+        [
+          "Modified Duration",
+          "3.6 years"
+        ],
+        [
+          "Macaulay Duration",
+          "3.8 years"
+        ]
+      ],
+      "ratios": [
+        [
+          "Potential Risk Class (PRC)",
+          "B-III (moderate credit risk, relatively high interest rate risk)"
+        ]
+      ],
+      "asset_allocation": [
+        [
+          "Corporate bonds rated AA+ and above",
+          "80%",
+          "100%"
+        ],
+        [
+          "Other debt and money market instruments",
+          "0%",
+          "20%"
+        ],
+        [
+          "Units of REITs and InvITs",
+          "0%",
+          "10%"
+        ]
+      ],
+      "extra_notes": [],
+      "tax_note": "Debt-oriented scheme. Capital gains are taxed as per the investor's income tax slab rate, as per rules applicable at the time of redemption.",
+      "file_name": "F10_sahyadri_corporate_bond_fund.pdf"
+    }
+  ]
+}
